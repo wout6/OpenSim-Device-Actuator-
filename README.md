@@ -1,0 +1,1 @@
+This repository contains the modified OpenSim XML files used for the Mars and Microgravity simulations. Each device is uniquely calibrated with force parameters and torque input, according to their gravitational environment.
